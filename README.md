@@ -40,5 +40,5 @@ I am working towards building projects involving:
 
 GitHub: https://github.com/Geoeazi25
 
-*Learning, building and contributing to open-source technology.*
+*Learning, building and contributing to open source technology.*
 -->
