@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hello, I'm Ezekiel 👋
 
-<!--
-**Geoeazi25/Geoeazi25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### GIS Analyst | Geospatial Intelligence | Spatial Data Analysis
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I am a GIS Analyst with a growing interest in applying geospatial technologies, data analysis and emerging technologies to solve real-world problems.
+
+My professional interests include:
+
+- 🗺️ Geographic Information Systems (GIS)
+- 🌍 Geospatial Intelligence and Spatial Analysis
+- 🐍 Python Programming and GIS Automation
+- 📊 Data Analysis and Visualisation
+- 🤖 Artificial Intelligence and Automation
+- 🔐 Cybersecurity and Digital Intelligence
+
+### Currently Learning
+
+- QGIS and ArcGIS
+- Python for Geospatial Analysis
+- Remote Sensing and Earth Observation
+- Spatial Database Management
+- Geospatial Automation
+
+### My Mission
+
+To develop practical geospatial solutions, discover meaningful patterns in data and contribute to technology-driven problem solving.
+
+### Areas of Project Development
+
+I am working towards building projects involving:
+
+- Geospatial data analysis
+- Infrastructure and facility mapping
+- Location-based intelligence
+- Spatial data processing and automation
+
+### Let's Connect
+
+GitHub: https://github.com/Geoeazi25
+
+*Learning, building and contributing to open-source technology.*
 -->
