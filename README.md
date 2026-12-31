@@ -4,7 +4,7 @@
 
 Welcome to my GitHub profile!
 
-I am a GIS Analyst with a growing interest in applying geospatial technologies, data analysis and emerging technologies to solve real-world problems.
+I am a GIS Analyst with a growing interest in applying geospatial technologies, data analysis and emerging technologies to solve real world problems.
 
 My professional interests include:
 
@@ -25,7 +25,7 @@ My professional interests include:
 
 ### My Mission
 
-To develop practical geospatial solutions, discover meaningful patterns in data and contribute to technology-driven problem solving.
+To develop practical geospatial solutions, discover meaningful patterns in data and contribute to technology driven problem solving.
 
 ### Areas of Project Development
 
