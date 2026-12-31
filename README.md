@@ -13,7 +13,7 @@ My professional interests include:
 - 🐍 Python Programming and GIS Automation
 - 📊 Data Analysis and Visualisation
 - 🤖 Artificial Intelligence and Automation
-- 🔐 Cybersecurity and Digital Intelligence
+- 🔐 Digital Intelligence
 
 ### Currently Learning
 
